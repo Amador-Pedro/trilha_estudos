@@ -22,3 +22,18 @@ Contrastes calculados por luminância relativa sRGB: texto claro #172C29 sobre b
 Referências: [contraste de texto](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) e [contraste não textual](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html), W3C.
 
 Pendente: auditoria com leitor de tela, navegação completa por teclado, zoom de 200% e 400%, teste em outros navegadores e avaliação com colegas. Não há certificação de conformidade WCAG completa.
+
+
+## Revisão visual 1.3.0 — 02/12/2026
+
+- Sintaxe JavaScript, existência dos arquivos, links e âncoras verificados.
+- Duas paletas verificadas: menor contraste entre texto e fundos principais de 5,45:1.
+- Home, cartões, página de método, carrossel, formulário e login inspecionados no navegador.
+- Busca por memoria e filtro Foco retornaram dois métodos; Meus salvos retornou o método salvo.
+- Progresso marcado em uma página individual apareceu como 1 de 6 na home; os dados de teste foram removidos.
+- Modo escuro e fonte ampliada preservados ao navegar entre as páginas.
+- Tela de 390 x 844, com fonte de 20 px: conteúdo de 375 px e largura útil de 375 px, sem rolagem horizontal.
+- Formulário demonstrativo validou os campos e confirmou que não há envio.
+- Ajustado o contraste do botão principal no estado de hover.
+
+Limites: sem teste em aparelhos físicos ou leitores de tela; não é uma auditoria completa de acessibilidade.
