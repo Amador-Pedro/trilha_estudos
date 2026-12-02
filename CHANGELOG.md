@@ -1,5 +1,15 @@
 # Histórico de versões
 
+## 1.3.0 — 02/12/2026
+
+- Redesenho visual com tipografia, espaçamento e componentes consistentes em todas as páginas.
+- Nova abertura com fotografia, chamada principal e acesso direto ao Pomodoro.
+- Busca e filtros reunidos em uma área própria; cartões com categoria e duração separadas, fotos em destaque e ações mais claras.
+- Seção de progresso reorganizada, novo carrossel fotográfico e formulário com acabamento consistente.
+- Páginas dos métodos e login acompanham a mesma identidade.
+- Preservados textos azuis no tema claro, cinzas no tema escuro, controles no topo, favoritos e progresso local.
+
+
 ## 1.2.1 — 26/11/2026
 
 - Controles de modo escuro e ampliação de fonte movidos para o cabeçalho da página inicial, antes do conteúdo principal.

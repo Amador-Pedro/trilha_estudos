@@ -2,7 +2,7 @@
 
 Primeira versão do projeto de Desenvolvimento de Interfaces, 2º semestre de 2026. O site permite explorar métodos de estudo, salvar favoritos e marcar os métodos experimentados. É um protótipo acadêmico desenvolvido com apoio de IA; não oferece autenticação real ou envio de mensagens.
 
-**[Abrir o site publicado](https://amador-pedro.github.io/trilha-estudos-di/)** · [Código no GitHub](https://github.com/Amador-Pedro/trilha-estudos-di)
+**[Abrir o site publicado](https://amador-pedro.github.io/trilha_estudos/)** · [Código no GitHub](https://github.com/Amador-Pedro/trilha_estudos)
 
 O repositório inclui o relatório parcial em PDF e Word, `APRESENTACAO.md`, `ENTENDA-O-CODIGO.md`, `TESTES.md` e `USO-DE-IA.md`. O PDF foi renderizado e inspecionado. A versão Word é editável; sua paginação não pôde ser conferida neste ambiente. Preencha nome e RA antes de entregar o relatório. A Parte C precisa ser escrita pessoalmente.
 
@@ -83,3 +83,8 @@ Consulte CHANGELOG.md para o histórico de versões e os limites da verificaçã
 ## Imagens da versão 1.2.0
 
 As seis metodologias usam cenas de estudo em estilo fotográfico geradas com IA, em azul, cinza e branco. Os arquivos metodos/*-v2.jpg são compartilhados pelos cartões e páginas dos métodos. Consulte metodos/PROMPTS.md para os prompts e a origem.
+
+## Identidade visual 1.3.0
+
+A atualização de 02/12/2026 reorganiza a página inicial com abertura fotográfica, área de busca e filtros, cartões de métodos e seção de progresso. As páginas individuais e o login usam os mesmos componentes. O site continua estático, com preferências e progresso armazenados neste navegador. Nenhuma biblioteca, fonte remota ou serviço novo é necessário.
+

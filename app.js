@@ -25,9 +25,9 @@ const cards = document.querySelector('#cards');
 function renderCards() {
   const query = normalize(document.querySelector('#busca').value.trim());
   const visible = methods.filter(m => (filter === 'Todos' || (filter === 'Salvos' ? saved.has(m.id) : m.category === filter)) && normalize(`${m.title} ${m.category} ${m.intro}`).includes(query));
-  cards.innerHTML = visible.map(m => `<article class="card"><a class="card-visual" href="${m.id}.html" aria-label="Conhecer ${m.title}"><img class="method-art" src="${m.image}" alt="${m.imageAlt}" width="1586" height="992" loading="lazy"></a><div class="card-top"><span>${m.category} · ${m.time}</span></div><div class="card-body"><h3><a href="${m.id}.html">${m.title}</a></h3><p>${m.intro}</p><div class="card-actions"><a class="method-link" href="${m.id}.html" aria-label="Como usar ${m.title}">Como usar</a><button data-save="${m.id}" aria-label="Salvar ${m.title}" aria-pressed="${saved.has(m.id)}">${saved.has(m.id) ? 'Salvo' : 'Salvar'}</button></div><label class="check-label"><input type="checkbox" data-done="${m.id}" ${done.has(m.id) ? 'checked' : ''}>Já experimentei</label></div></article>`).join('');
+  cards.innerHTML = visible.map(m => `<article class="card"><a class="card-visual" href="${m.id}.html" aria-label="Conhecer ${m.title}"><img class="method-art" src="${m.image}" alt="${m.imageAlt}" width="1586" height="992" loading="lazy"></a><div class="card-top"><span class="category-badge">${m.category}</span><span class="method-time">${m.time}</span></div><div class="card-body"><h3><a href="${m.id}.html">${m.title}</a></h3><p>${m.intro}</p><div class="card-actions"><a class="method-link" href="${m.id}.html" aria-label="Como usar ${m.title}">Como usar</a><button data-save="${m.id}" aria-label="Salvar ${m.title}" aria-pressed="${saved.has(m.id)}">${saved.has(m.id) ? 'Salvo' : 'Salvar'}</button></div><label class="check-label"><input type="checkbox" data-done="${m.id}" ${done.has(m.id) ? 'checked' : ''}>Já experimentei</label></div></article>`).join('');
   // O conteúdo interpolado acima é fixo no código; a busca nunca vira HTML.
-  document.querySelector('#resultados').textContent = visible.length ? `${visible.length} método(s) encontrado(s).` : 'Nenhum método encontrado. Tente outra palavra ou categoria.';
+  document.querySelector('#resultados').textContent = visible.length ? `${visible.length} ${visible.length === 1 ? 'método encontrado' : 'métodos encontrados'}` : 'Nenhum método encontrado. Tente outra palavra ou categoria.';
 }
 function updateProgress() { const label = `${done.size} de ${methods.length}`; document.querySelector('#progresso').textContent = label; const bar = document.querySelector('#barra'); bar.value = done.size; bar.textContent = label; }
 if (cards) {
@@ -75,9 +75,9 @@ document.querySelector('#font')?.addEventListener('click', () => { large = !larg
 
 // Etapa 5: carrossel manual, sem avanço automático ou animação obrigatória.
 const slides = [
-  {title:'Prepare o espaço. Abra possibilidades.',text:'Deixe por perto apenas o material necessário para o próximo bloco de estudo.',image:'estudo.svg',alt:'Mesa com livros, planta e caderno'},
-  {title:'Uma ideia de cada vez.',text:'Transforme um assunto grande em perguntas pequenas que você consegue responder.',image:'ideias.svg',alt:'Cartões organizados em torno de uma lâmpada'},
-  {title:'Faça espaço para uma pausa.',text:'Planeje um intervalo entre as atividades e ajuste sua rotina ao que você precisa.',image:'pausa.svg',alt:'Xícara e planta ao lado de uma janela'}
+  {title:'Prepare o espaço. Abra possibilidades.',text:'Deixe por perto apenas o material necessário para o próximo bloco de estudo.',image:'metodos/pomodoro-v2.jpg',alt:'Temporizador azul com livros e caderno em uma mesa de estudos'},
+  {title:'Uma ideia de cada vez.',text:'Transforme um assunto grande em perguntas pequenas que você consegue responder.',image:'metodos/feynman-v2.jpg',alt:'Quadro branco com uma explicação em formas simples'},
+  {title:'Faça um plano que cabe na sua semana.',text:'Reserve horários possíveis para estudar, revisar e descansar. Uma rotina sustentável também precisa de espaço livre.',image:'metodos/semana-v2.jpg',alt:'Agenda aberta com horários organizados em azul'}
 ];
 let slide = 0;
 function showSlide() { const s = slides[slide]; document.querySelector('#slide-title').textContent = s.title; document.querySelector('#slide-text').textContent = s.text; document.querySelector('#slide-count').textContent = `DICA ${slide + 1} DE ${slides.length}`; document.querySelector('#slide-img').src = `${s.image}`; document.querySelector('#slide-img').alt = s.alt; }
